@@ -2,7 +2,7 @@
 
 Proyecto educativo inspirado en el laboratorio de Mall Customers. Construye segmentos con KMeans, entrena clasificadores supervisados para predecir esos segmentos, registra experimentos en MLflow, expone predicciones con FastAPI y presenta una interfaz Streamlit. Prometheus y Grafana recopilan y visualizan metricas de la API.
 
-Integrantes: Luis Gerardo Restrepo, Sergio uis Pantoja Lasso y Dilmer Gutierrez. Consulta [CONTRIBUTORS.md](CONTRIBUTORS.md).
+Integrantes: Luis Gerardo Restrepo, Dilmer Gutierrez y Sergio Luis Pantoja Lasso. Consulta [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 Informe del laboratorio: [informe_laboratorio_mlops.pdf](informe_laboratorio_mlops.pdf).
 

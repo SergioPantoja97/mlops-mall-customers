@@ -1,9 +1,8 @@
 # Integrantes
 
 - Luis Gerardo Restrepo
-- Sergio uis Pantoja Lasso
 - Dilmer Gutierrez
+- Sergio Luis Pantoja Lasso
 
-Los nombres se incluyen según fueron proporcionados para el laboratorio. Para invitar
-a los integrantes como colaboradores de GitHub se necesitan sus nombres de usuario
-exactos; esta lista no concede permisos en la plataforma.
+Esta lista identifica a los integrantes del laboratorio; no concede permisos de
+colaboración en GitHub.
